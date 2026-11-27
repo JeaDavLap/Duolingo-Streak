@@ -2,11 +2,11 @@ name: Do a Duolingo lesson
 
 on:
   schedule:
-    - cron: '0 7 * * *'
+    - cron: '0 12 * * *'
   workflow_dispatch:
     inputs:
       lessons:
-        default: 75
+        default: 40
         description: 'Number of lessons to be completed'
         required: true
         type: number
@@ -20,4 +20,4 @@ jobs:
       - run: node index.js
         env:
           DUOLINGO_JWT: ${{ secrets.DUOLINGO_JWT }}
-          LESSONS: ${{ inputs.lessons || secrets.LESSONS || '75' }}
+          LESSONS: ${{ inputs.lessons || secrets.LESSONS || '40' }}
