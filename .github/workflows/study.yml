@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       lessons:
-        default: 25
+        default: 75
         description: 'Number of lessons to be completed'
         required: true
         type: number
